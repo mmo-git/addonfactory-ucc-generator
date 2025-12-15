@@ -463,7 +463,7 @@
         },
         "syntax": {
           "type": "string",
-          "maxLength": 100,
+          "maxLength": 1000,
           "description": "Syntax for the custom search command. It is an required attribute for searchbnf.conf."
         },
         "usage": {
